@@ -1,0 +1,462 @@
+/* =========================================================
+   WEATHER INFORMATION APP
+   Professional JavaFX Dashboard
+   ========================================================= */
+
+
+/* =========================================================
+   ROOT APPLICATION
+   ========================================================= */
+
+.app-root {
+    -fx-font-family: "Segoe UI";
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.header {
+    -fx-background-color: rgba(10, 18, 35, 0.68);
+
+    -fx-background-radius: 0 0 18px 18px;
+
+    -fx-border-color: rgba(255, 255, 255, 0.18);
+
+    -fx-border-width: 0 0 1px 0;
+}
+
+
+/* Main application title */
+
+.app-title {
+    -fx-text-fill: white;
+
+    -fx-font-size: 27px;
+
+    -fx-font-weight: bold;
+}
+
+
+/* Subtitle */
+
+.app-subtitle {
+    -fx-text-fill: rgba(255, 255, 255, 0.80);
+
+    -fx-font-size: 13px;
+}
+
+
+/* =========================================================
+   SEARCH AREA
+   ========================================================= */
+
+.search-area {
+    -fx-padding: 8px 10px;
+
+    -fx-background-color: rgba(255, 255, 255, 0.13);
+
+    -fx-background-radius: 13px;
+
+    -fx-border-color: rgba(255, 255, 255, 0.18);
+
+    -fx-border-width: 1px;
+
+    -fx-border-radius: 13px;
+}
+
+
+/* Search field */
+
+.search-field {
+    -fx-background-color: rgba(255, 255, 255, 0.95);
+
+    -fx-background-radius: 9px;
+
+    -fx-border-radius: 9px;
+
+    -fx-border-color: transparent;
+
+    -fx-padding: 9px 13px;
+
+    -fx-font-size: 14px;
+
+    -fx-text-fill: #172033;
+
+    -fx-prompt-text-fill: #6b7280;
+}
+
+
+/* Search field when selected */
+
+.search-field:focused {
+    -fx-border-color: #60a5fa;
+
+    -fx-border-width: 2px;
+}
+
+
+/* =========================================================
+   SEARCH BUTTON
+   ========================================================= */
+
+.search-button {
+    -fx-background-color: #2563eb;
+
+    -fx-text-fill: white;
+
+    -fx-font-size: 14px;
+
+    -fx-font-weight: bold;
+
+    -fx-padding: 9px 18px;
+
+    -fx-background-radius: 9px;
+
+    -fx-border-radius: 9px;
+
+    -fx-cursor: hand;
+}
+
+
+/* Button hover */
+
+.search-button:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+
+/* Button pressed */
+
+.search-button:pressed {
+    -fx-background-color: #1e40af;
+}
+
+
+/* =========================================================
+   UNIT SELECTOR
+   ========================================================= */
+
+.unit-box {
+    -fx-background-color: rgba(255, 255, 255, 0.95);
+
+    -fx-background-radius: 9px;
+
+    -fx-border-radius: 9px;
+
+    -fx-font-size: 13px;
+
+    -fx-text-fill: #172033;
+}
+
+
+/* =========================================================
+   CURRENT WEATHER CARD
+   ========================================================= */
+
+.weather-card {
+    -fx-background-color: rgba(8, 18, 35, 0.60);
+
+    -fx-background-radius: 22px;
+
+    -fx-border-color: rgba(255, 255, 255, 0.22);
+
+    -fx-border-width: 1px;
+
+    -fx-border-radius: 22px;
+
+    -fx-effect:
+        dropshadow(
+            gaussian,
+            rgba(0, 0, 0, 0.25),
+            18,
+            0.20,
+            0,
+            6
+        );
+}
+
+
+/* =========================================================
+   CURRENT WEATHER ICON
+   ========================================================= */
+
+.weather-icon {
+    -fx-text-fill: white;
+
+    -fx-font-size: 58px;
+}
+
+
+/* =========================================================
+   CITY NAME
+   ========================================================= */
+
+.city-label {
+    -fx-text-fill: white;
+
+    -fx-font-size: 26px;
+
+    -fx-font-weight: bold;
+}
+
+
+/* =========================================================
+   TEMPERATURE
+   ========================================================= */
+
+.temperature-label {
+    -fx-text-fill: white;
+
+    -fx-font-size: 36px;
+
+    -fx-font-weight: bold;
+}
+
+
+/* =========================================================
+   WEATHER CONDITION
+   ========================================================= */
+
+.condition-label {
+    -fx-text-fill: rgba(255, 255, 255, 0.90);
+
+    -fx-font-size: 15px;
+}
+
+
+/* =========================================================
+   WEATHER DETAILS
+   ========================================================= */
+
+.weather-detail {
+    -fx-text-fill: white;
+
+    -fx-font-size: 13px;
+
+    -fx-font-weight: bold;
+
+    -fx-padding: 6px 14px;
+
+    -fx-background-color: rgba(255, 255, 255, 0.12);
+
+    -fx-background-radius: 9px;
+}
+
+
+/* =========================================================
+   FORECAST SECTION
+   ========================================================= */
+
+.forecast-title {
+    -fx-text-fill: white;
+
+    -fx-font-size: 19px;
+
+    -fx-font-weight: bold;
+
+    -fx-padding: 2px 0;
+}
+
+
+/* =========================================================
+   FORECAST CARDS
+   ========================================================= */
+
+.forecast-card {
+    -fx-background-color: rgba(8, 18, 35, 0.60);
+
+    -fx-background-radius: 14px;
+
+    -fx-border-color: rgba(255, 255, 255, 0.20);
+
+    -fx-border-width: 1px;
+
+    -fx-border-radius: 14px;
+
+    -fx-padding: 7px;
+
+    -fx-effect:
+        dropshadow(
+            gaussian,
+            rgba(0, 0, 0, 0.20),
+            8,
+            0.15,
+            0,
+            3
+        );
+}
+
+
+/* Forecast hover */
+
+.forecast-card:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.18);
+
+    -fx-border-color: rgba(255, 255, 255, 0.35);
+}
+
+
+/* Forecast day */
+
+.forecast-day {
+    -fx-text-fill: white;
+
+    -fx-font-size: 12px;
+
+    -fx-font-weight: bold;
+}
+
+
+/* Forecast icon */
+
+.forecast-icon {
+    -fx-text-fill: white;
+
+    -fx-font-size: 28px;
+}
+
+
+/* Forecast temperature */
+
+.forecast-temperature {
+    -fx-text-fill: white;
+
+    -fx-font-size: 15px;
+
+    -fx-font-weight: bold;
+}
+
+
+/* =========================================================
+   RECENT SEARCHES PANEL
+   ========================================================= */
+
+.history-panel {
+    -fx-background-color: rgba(8, 18, 35, 0.62);
+
+    -fx-background-radius: 18px;
+
+    -fx-border-color: rgba(255, 255, 255, 0.20);
+
+    -fx-border-width: 1px;
+
+    -fx-border-radius: 18px;
+
+    -fx-effect:
+        dropshadow(
+            gaussian,
+            rgba(0, 0, 0, 0.20),
+            14,
+            0.15,
+            0,
+            5
+        );
+}
+
+
+/* History title */
+
+.history-title {
+    -fx-text-fill: white;
+
+    -fx-font-size: 17px;
+
+    -fx-font-weight: bold;
+}
+
+
+/* =========================================================
+   HISTORY LIST
+   ========================================================= */
+
+.history-list {
+    -fx-background-color: rgba(255, 255, 255, 0.07);
+
+    -fx-background-radius: 11px;
+
+    -fx-border-color: transparent;
+
+    -fx-control-inner-background: transparent;
+}
+
+
+/* History list cells */
+
+.history-list .list-cell {
+    -fx-background-color: transparent;
+
+    -fx-text-fill: white;
+
+    -fx-font-size: 13px;
+
+    -fx-padding: 9px;
+}
+
+
+/* History hover */
+
+.history-list .list-cell:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.12);
+}
+
+
+/* Selected history item */
+
+.history-list .list-cell:selected {
+    -fx-background-color: rgba(37, 99, 235, 0.65);
+
+    -fx-text-fill: white;
+}
+
+
+/* =========================================================
+   SCROLLBAR
+   ========================================================= */
+
+.scroll-bar {
+    -fx-background-color: transparent;
+}
+
+
+.scroll-bar .thumb {
+    -fx-background-color: rgba(255, 255, 255, 0.30);
+
+    -fx-background-radius: 10px;
+}
+
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.45);
+}
+
+
+/* =========================================================
+   COMBO BOX POPUP
+   ========================================================= */
+
+.combo-box-popup .list-view {
+    -fx-background-color: white;
+}
+
+
+.combo-box-popup .list-cell {
+    -fx-text-fill: #172033;
+
+    -fx-padding: 8px;
+}
+
+
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: #dbeafe;
+}
+
+
+/* =========================================================
+   GENERAL TEXT POLISH
+   ========================================================= */
+
+.label {
+    -fx-font-smoothing-type: lcd;
+}
